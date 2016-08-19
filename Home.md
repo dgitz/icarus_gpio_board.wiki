@@ -7,8 +7,14 @@ The preliminary design for the GPIO Board will feature the following:
 * 16 Digital Input/Outut (including Quadrature Encoder, PWM, etc)
 * 4 Analog Voltage Inputs
 * 4 Force sensor Inputs
-* Communicates to Control Board via SPI (includes 1 Device Select pin)
+* Communicates to Control Board via Serial
 
+# Tasks To Complete
+1. Re-number Serial messages to be in order.
+1. Redefine Pin structure (Use Arrays instead of individual elements)
+ 
+Commands Not Supported
+1. 
 ## References
 http://www.robotshop.com/en/16-channel-servo-controller-hat-kit-raspberry-pi.html
 http://www.robotshop.com/en/raspberry-pi-gpio-shield.html
