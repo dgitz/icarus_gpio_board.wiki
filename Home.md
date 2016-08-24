@@ -9,6 +9,14 @@ The preliminary design for the GPIO Board will feature the following:
 * 4 Force sensor Inputs
 * Communicates to Control Board via Serial
 
+# LED's
+  * Status LED:  
+    1. While booting stays on.
+    1. Blinks at 10 Hz while operating.
+  * Error LED:
+    1. While booting stays on, then turns off.
+    1. If an error condition occurs stays on.
+
 # Tasks To Complete
 1. Re-number Serial messages to be in order.
 1. Redefine Pin structure (Use Arrays instead of individual elements)
