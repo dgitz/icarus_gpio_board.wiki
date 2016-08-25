@@ -23,8 +23,8 @@ The preliminary design for the GPIO Board will feature the following:
  
 # Command List
 * Diagnostic
-* TestMessageCounter
-* TestMessageCommand
+* TestMessageCounter (Not Supported)
+* TestMessageCommand (Not Supported)
 * Configure_DIO_PortA
 * GPIO_Board_Mode
 * Set_DIO_PortA
@@ -36,12 +36,12 @@ The preliminary design for the GPIO Board will feature the following:
 * Get_ANA_PortB
 
 # I/O List 
-* DigitalInput
+* DigitalInput 
 * DigitalOutput
 * AnalogInput
-* ForceSensorInput
-* UltrasonicInput
-* QuadratureEncoderInput
+* ForceSensorInput (Not Supported)
+* UltrasonicInput (Not Supported)
+* QuadratureEncoderInput (Not Supported)
 * PWMOutput
 
 # References
