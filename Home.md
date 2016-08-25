@@ -21,8 +21,21 @@ The preliminary design for the GPIO Board will feature the following:
 1. Re-number Serial messages to be in order.
 1. Redefine Pin structure (Use Arrays instead of individual elements)
  
-Commands Not Supported
-1. 
+Command List
+* Diagnostic
+* TestMessageCounter
+* TestMessageCommand
+* Configure_DIO_PortA
+* GPIO_Board_Mode
+* Set_DIO_PortA
+* Get_DIO_PortA
+* Get_ANA_PortA
+* Configure_DIO_PortB
+* Set_DIO_PortB
+* Get_DIO_PortB
+* Get_ANA_PortB
+
+I/O List 
 ## References
 http://www.robotshop.com/en/16-channel-servo-controller-hat-kit-raspberry-pi.html
 http://www.robotshop.com/en/raspberry-pi-gpio-shield.html
