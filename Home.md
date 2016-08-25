@@ -22,6 +22,7 @@ The preliminary design for the GPIO Board will feature the following:
 1. Redefine Pin structure (Use Arrays instead of individual elements)
  
 # Command List
+* FirmwareVersion
 * Diagnostic
 * TestMessageCounter (Not Supported)
 * TestMessageCommand (Not Supported)
