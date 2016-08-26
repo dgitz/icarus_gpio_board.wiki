@@ -22,19 +22,19 @@ The preliminary design for the GPIO Board will feature the following:
 1. Redefine Pin structure (Use Arrays instead of individual elements)
  
 # Command List
-* FirmwareVersion
-* Diagnostic
-* TestMessageCounter 
-* TestMessageCommand 
-* Configure_DIO_PortA
-* GPIO_Board_Mode
-* Set_DIO_PortA
-* Get_DIO_PortA
-* Configure_DIO_PortB
-* Set_DIO_PortB
-* Get_DIO_PortB
-* Get_ANA_PortA
-* Get_ANA_PortB
+* FirmwareVersion (M<-S)
+* Diagnostic (M<-S)
+* TestMessageCounter (M<-S)
+* TestMessageCommand (M->S)
+* Configure_DIO_PortA (M->S)
+* GPIO_Board_Mode (M->S)
+* Set_DIO_PortA (M->S)
+* Get_DIO_PortA (M<-S)
+* Configure_DIO_PortB (M->S)
+* Set_DIO_PortB (M->S)
+* Get_DIO_PortB (M<-S)
+* Get_ANA_PortA (M<-S)
+* Get_ANA_PortB (M<-S)
 
 # I/O List 
 * DigitalInput 
