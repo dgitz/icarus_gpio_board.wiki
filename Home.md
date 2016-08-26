@@ -24,8 +24,8 @@ The preliminary design for the GPIO Board will feature the following:
 # Command List
 * FirmwareVersion
 * Diagnostic
-* TestMessageCounter (Not Supported)
-* TestMessageCommand (Not Supported)
+* TestMessageCounter 
+* TestMessageCommand 
 * Configure_DIO_PortA
 * GPIO_Board_Mode
 * Set_DIO_PortA
