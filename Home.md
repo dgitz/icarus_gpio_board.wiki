@@ -40,6 +40,7 @@ The preliminary design for the GPIO Board will feature the following:
 * DigitalInput 
 * DigitalOutput
 * AnalogInput
+* AnalogOutput
 * ForceSensorInput (Not Supported)
 * UltrasonicInput (Not Supported)
 * QuadratureEncoderInput (Not Supported)
