@@ -11,7 +11,7 @@ The preliminary design for the GPIO Board will feature the following:
 
 # LED's
   * Status LED:  
-    1. When powered on blinks according to current FW version installed.
+    1. When powered on blinks according to current FW version installed. (Major Release, Minor Release, Build #)
     1. While booting stays on.
     1. Blinks at 10 Hz while operating.
   * Error LED:
