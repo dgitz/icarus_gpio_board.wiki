@@ -4,7 +4,7 @@ The GPIO Board is used on the ICARUS Rover.  For more info on the Rover visit: [
 # Status
 The GPIO Board is currently being designed and validated and software developed for in parallel.  Currently I have a bread-board version of the Board with all the functional components except for the force sensor circuitry.  Here's some pics:
 
-<img src="https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/GPIO_Board/BBPrototype_A.jpg" alt="" width="100" height="100">
+<img src="https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/GPIO_Board/BBPrototype_A.jpg" alt="" width="100">
 
 
 # Design
