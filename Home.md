@@ -9,8 +9,7 @@ The GPIO Board is currently being designed and validated and software developed 
 The preliminary design for the GPIO Board will feature the following:
 * Based on the Parallax Propellor
 * 16 Digital Input/Outut (including Quadrature Encoder, PWM, etc)
-* 4 Analog Voltage Inputs
-* 4 Force sensor Inputs
+* 8 Analog Voltage Inputs/ 8 Force Sensor Inputs (in 4-pin pairs)
 * Communicates to Control Board via Serial
 
 # LED's
@@ -23,24 +22,26 @@ The preliminary design for the GPIO Board will feature the following:
     1. During normal operation turns off.
     1. If an error condition occurs stays on.
 
-# Tasks To Complete
-1. Re-number Serial messages to be in order.
-1. Redefine Pin structure (Use Arrays instead of individual elements)
- 
-# Command List
-* FirmwareVersion (M<-S)
-* Diagnostic (M<-S)
-* TestMessageCounter (M<-S)
-* TestMessageCommand (M->S)
-* Configure_DIO_PortA (M->S)
-* GPIO_Board_Mode (M->S)
-* Set_DIO_PortA (M->S)
-* Get_DIO_PortA (M<-S)
-* Configure_DIO_PortB (M->S)
-* Set_DIO_PortB (M->S)
-* Get_DIO_PortB (M<-S)
-* Get_ANA_PortA (M<-S)
-* Get_ANA_PortB (M<-S)
+
+# Supported Command List  (See [eROS](https://github.com/dgitz/eROS/wiki) for Message Definition)
+The following commands are currently supported in the GPIO Board software.  Here, M stands for Master, and S stands for Slave.  The Master is the ControlModule, and the Slave is the GPIO Board.
+* Diagnostic (0xAB12) (M<-S)
+* Configure_DIO_PortA (0xAB16) (M->S)
+* GPIO_Board_Mode (0xAB17) (M<->S)
+* Set_DIO_PortA (0xAB18) (M->S)
+* Configure_DIO_PortB (0xAB16) (M->S)
+* Set_DIO_PortB (0xAB22) (M->S)
+* Get_ANA_PortA (0xAB19) (M<-S)
+* Get_ANA_PortB (0xAB20) (M<-S)
+
+# In Development Command List (See [eROS](https://github.com/dgitz/eROS/wiki) for Message Definition)
+The following commands are currently in development in the GPIO Board software.  Here, M stands for Master, and S stands for Slave.  The Master is the ControlModule, and the Slave is the GPIO Board.
+* FirmwareVersion (0xAB25) (M<-S)
+* TestMessageCounter (0xAB14) (M<-S)
+* TestMessageCommand (0xAB15) (M->S)
+* Get_DIO_PortA (0xAB23) (M<-S)
+* Get_DIO_PortB (0xAB24) (M<-S)
+
 
 # I/O List 
 * DigitalInput 
