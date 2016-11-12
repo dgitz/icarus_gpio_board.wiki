@@ -1,6 +1,10 @@
 # GPIO Board 
 The GPIO Board is used on the ICARUS Rover.  For more info on the Rover visit: [ICARUS Rover Wiki](https://github.com/dgitz/icarus_rover_v2/wiki)
 
+# Status
+The GPIO Board is currently being designed and validated and software developed for in parallel.  Currently I have a bread-board version of the Board with all the functional components except for the force sensor circuitry.  Here's a pic:
+
+
 # Design
 The preliminary design for the GPIO Board will feature the following:
 * Based on the Parallax Propellor
@@ -11,11 +15,12 @@ The preliminary design for the GPIO Board will feature the following:
 
 # LED's
   * Status LED:  
-    1. When powered on blinks according to current FW version installed. (Major Release, Minor Release, Build #)
     1. While booting stays on.
     1. Blinks at 10 Hz while operating.
   * Error LED:
-    1. While booting stays on, then turns off.
+    1. When powered on blinks according to current FW version installed. (Major Release, Minor Release, Build #)
+    1. For rest of boot cycle stays on.
+    1. During normal operation turns off.
     1. If an error condition occurs stays on.
 
 # Tasks To Complete
