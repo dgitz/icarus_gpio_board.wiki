@@ -21,6 +21,7 @@ The preliminary design for the GPIO Board will feature the following:
   * Error LED:
     1. When powered on blinks according to current FW version installed. (Major Release, Minor Release, Build #)
     1. For rest of boot cycle stays on.
+    1. Until communication with GPIO Node starts, blinks at 10 Hz.
     1. During normal operation turns off.
     1. If an error condition occurs stays on.
 
