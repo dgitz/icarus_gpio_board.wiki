@@ -11,7 +11,7 @@ The GPIO Board is currently being designed and validated and software developed 
 The preliminary design for the GPIO Board will feature the following:
 * Based on the Parallax Propellor
 * 16 Digital Input/Outut (including Quadrature Encoder, PWM, etc)
-* 8 Analog Voltage Inputs/ 8 Force Sensor Inputs (in 4-pin pairs)
+* 8 Analog Voltage Inputs/ 8 Force Sensor Inputs
 * Communicates to Control Board via Serial
 
 # LED's
