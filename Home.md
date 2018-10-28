@@ -1,3 +1,5 @@
+# NOT USED - ARCHIVED
+
 # GPIO Board 
 The GPIO Board is used on the ICARUS Rover.  For more info on the Rover visit: [ICARUS Rover Wiki](https://github.com/dgitz/icarus_rover_v2/wiki)  For info on the associated software running on the ControlModule see [GPIO_Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
 
